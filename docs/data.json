@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T18:27:26.531304+09:00",
+ "generated_at": "2026-12-17T00:52:27.602061+09:00",
  "sources": {
   "egov-pubcome": {
    "name": "e-Gov パブリックコメント（国）",
    "area": "国",
-   "fails": 253,
+   "fails": 254,
    "last_success": "2026-08-11T02:37:28.743127+09:00",
    "items_seen": 13,
    "last_error": "fetch failed: https://public-comment.e-gov.go.jp/rss/pcm_list.xml"
@@ -13,182 +13,182 @@
    "name": "練馬区 手続中の都市計画（縦覧・意見書）",
    "area": "練馬区",
    "fails": 0,
-   "last_success": "2026-12-16T18:26:35.098706+09:00",
+   "last_success": "2026-12-17T00:51:43.201268+09:00",
    "items_seen": 16
   },
   "chiyoda-pubcome": {
    "name": "千代田区 パブリックコメント",
    "area": "千代田区",
    "fails": 0,
-   "last_success": "2026-12-16T18:26:38.756682+09:00",
+   "last_success": "2026-12-17T00:51:46.223265+09:00",
    "items_seen": 5
   },
   "chuo-rss": {
    "name": "中央区 新着情報RSS",
    "area": "中央区",
    "fails": 0,
-   "last_success": "2026-12-16T18:26:41.657067+09:00",
+   "last_success": "2026-12-17T00:51:48.453732+09:00",
    "items_seen": 0
   },
   "minato-pubcome": {
    "name": "港区 パブリックコメント",
    "area": "港区",
    "fails": 0,
-   "last_success": "2026-12-16T18:26:42.833423+09:00",
+   "last_success": "2026-12-17T00:51:49.596424+09:00",
    "items_seen": 19
   },
   "minato-juran": {
    "name": "港区 都市計画案の縦覧",
    "area": "港区",
    "fails": 0,
-   "last_success": "2026-12-16T18:26:44.166678+09:00",
+   "last_success": "2026-12-17T00:51:50.916468+09:00",
    "items_seen": 9
   },
   "shinjuku-pubcome": {
    "name": "新宿区 パブリックコメント募集一覧",
    "area": "新宿区",
    "fails": 0,
-   "last_success": "2026-12-16T18:26:46.380813+09:00",
+   "last_success": "2026-12-17T00:51:53.006093+09:00",
    "items_seen": 0
   },
   "shinjuku-rss": {
    "name": "新宿区 新着情報RSS",
    "area": "新宿区",
    "fails": 0,
-   "last_success": "2026-12-16T18:26:47.109081+09:00",
+   "last_success": "2026-12-17T00:51:53.812844+09:00",
    "items_seen": 3
   },
   "bunkyo-pubcome": {
    "name": "文京区 パブリックコメント",
    "area": "文京区",
    "fails": 0,
-   "last_success": "2026-12-16T18:26:50.267587+09:00",
+   "last_success": "2026-12-17T00:51:56.669866+09:00",
    "items_seen": 7
   },
   "shinagawa-pubcome": {
    "name": "品川区 パブリックコメント",
    "area": "品川区",
    "fails": 0,
-   "last_success": "2026-12-16T18:26:51.808762+09:00",
+   "last_success": "2026-12-17T00:51:57.831590+09:00",
    "items_seen": 2
   },
   "meguro-pubcome": {
    "name": "目黒区 パブリックコメント",
    "area": "目黒区",
    "fails": 0,
-   "last_success": "2026-12-16T18:26:55.429006+09:00",
+   "last_success": "2026-12-17T00:52:00.016624+09:00",
    "items_seen": 5
   },
   "ota-pubcome": {
    "name": "大田区 パブリックコメント",
    "area": "大田区",
    "fails": 0,
-   "last_success": "2026-12-16T18:26:57.430926+09:00",
+   "last_success": "2026-12-17T00:52:01.802608+09:00",
    "items_seen": 12
   },
   "setagaya-pubcome": {
    "name": "世田谷区 パブリックコメント",
    "area": "世田谷区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:00.044789+09:00",
+   "last_success": "2026-12-17T00:52:03.489114+09:00",
    "items_seen": 4
   },
   "shibuya-pubcome": {
    "name": "渋谷区 パブリックコメント",
    "area": "渋谷区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:01.827635+09:00",
+   "last_success": "2026-12-17T00:52:04.909922+09:00",
    "items_seen": 0
   },
   "suginami-pubcome": {
    "name": "杉並区 パブリックコメント",
    "area": "杉並区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:05.485064+09:00",
+   "last_success": "2026-12-17T00:52:07.611797+09:00",
    "items_seen": 0
   },
   "suginami-rss": {
    "name": "杉並区 新着情報RSS（区政情報）",
    "area": "杉並区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:05.889112+09:00",
+   "last_success": "2026-12-17T00:52:08.707616+09:00",
    "items_seen": 0
   },
   "toshima-pubcome": {
    "name": "豊島区 パブリックコメント",
    "area": "豊島区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:08.929949+09:00",
+   "last_success": "2026-12-17T00:52:10.594503+09:00",
    "items_seen": 2
   },
   "kita-pubcome": {
    "name": "北区 パブリックコメント",
    "area": "北区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:10.392876+09:00",
+   "last_success": "2026-12-17T00:52:11.757935+09:00",
    "items_seen": 6
   },
   "arakawa-pubcome": {
    "name": "荒川区 パブリックコメント",
    "area": "荒川区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:13.857505+09:00",
+   "last_success": "2026-12-17T00:52:13.467621+09:00",
    "items_seen": 5
   },
   "adachi-pubcome": {
    "name": "足立区 パブリックコメント",
    "area": "足立区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:15.792255+09:00",
+   "last_success": "2026-12-17T00:52:16.000103+09:00",
    "items_seen": 29
   },
   "adachi-rss": {
    "name": "足立区 新着情報RSS",
    "area": "足立区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:16.771396+09:00",
+   "last_success": "2026-12-17T00:52:17.096174+09:00",
    "items_seen": 0
   },
   "katsushika-pubcome": {
    "name": "葛飾区 パブリックコメント",
    "area": "葛飾区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:18.307404+09:00",
+   "last_success": "2026-12-17T00:52:18.659132+09:00",
    "items_seen": 7
   },
   "edogawa-pubcome": {
    "name": "江戸川区 パブリックコメント",
    "area": "江戸川区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:21.627652+09:00",
+   "last_success": "2026-12-17T00:52:20.593655+09:00",
    "items_seen": 3
   },
   "nerima-rss": {
    "name": "練馬区 新着情報RSS",
    "area": "練馬区",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:22.994086+09:00",
+   "last_success": "2026-12-17T00:52:22.894738+09:00",
    "items_seen": 2
   },
   "tokyo-pubcome": {
    "name": "東京都 意見募集",
    "area": "東京都",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:23.751527+09:00",
+   "last_success": "2026-12-17T00:52:23.917656+09:00",
    "items_seen": 1
   },
   "tokyo-juran": {
    "name": "東京都 縦覧中の都市計画の案",
    "area": "東京都",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:25.609217+09:00",
+   "last_success": "2026-12-17T00:52:25.437958+09:00",
    "items_seen": 0
   },
   "musashino-pubcome": {
    "name": "武蔵野市 パブリックコメント",
    "area": "武蔵野市",
    "fails": 0,
-   "last_success": "2026-12-16T18:27:26.528783+09:00",
+   "last_success": "2026-12-17T00:52:27.599589+09:00",
    "items_seen": 0
   }
  },
@@ -312,7 +312,7 @@
    "url": "https://www.city.adachi.tokyo.jp/sangyo/keikaku_publiccomment.html",
    "deadline": "2026-10-30",
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "55b6bef1c1876ee0",
@@ -345,7 +345,7 @@
    "url": "https://www.city.nerima.tokyo.jp/kusei/machi/toshikeikakuzu/toshikeikaku/shimoshaku3_gennan.html",
    "deadline": "2026-11-02",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "d1f41d1d149f62a0",
@@ -356,7 +356,7 @@
    "url": "https://www.city.nerima.tokyo.jp/kusei/machi/toshikeikakuzu/toshikeikaku/nishikouen_gennan.html",
    "deadline": "2026-11-02",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "f07eab1fbb940781",
@@ -422,7 +422,7 @@
    "url": "https://www.city.chiyoda.lg.jp/koho/kuse/sankaku-kyodo/p-comment/2026/20261020.html",
    "deadline": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "3753c70063752012",
@@ -543,7 +543,7 @@
    "url": "http://www.city.shinjuku.lg.jp/seikatsu/kotsu01_20211015.html",
    "deadline": "2026-11-13",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "33e8fec4d42dbe12",
@@ -565,7 +565,7 @@
    "url": "https://www.city.adachi.tokyo.jp/kaigo/10kipubcom.html",
    "deadline": "2026-11-16",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ffcaf69806bd5d60",
@@ -587,7 +587,7 @@
    "url": "https://www.city.adachi.tokyo.jp/kotsu/12keikaku_pabukome.html",
    "deadline": "2026-11-16",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "3c83ce631eb795c3",
@@ -620,7 +620,7 @@
    "url": "https://www.city.minato.tokyo.jp/hofukukanri/20261116.html",
    "deadline": "2026-11-20",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "5b191498438c6a60",
@@ -664,7 +664,7 @@
    "url": "https://www.city.nerima.tokyo.jp/kusei/machi/toshikeikakuzu/toshikeikaku/shimo_ryokuchi_an.html",
    "deadline": "2026-11-25",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "55d66735e0ec96b2",
@@ -675,7 +675,7 @@
    "url": "https://www.city.nerima.tokyo.jp/kusei/machi/toshikeikakuzu/toshikeikaku/nagakubo_an.html",
    "deadline": "2026-11-25",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "81951c48cb2f8f55",
@@ -752,7 +752,7 @@
    "url": "https://www.city.adachi.tokyo.jp/toshi/toshimasu.html",
    "deadline": "2026-11-30",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "d879f6c56768138f",
@@ -796,7 +796,7 @@
    "url": "https://www.city.ota.tokyo.jp/seikatsu/fukushi/ud_fukumachi/udplan_boshu.html",
    "deadline": "2026-12-01",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "d8c11968b84a074b",
@@ -807,7 +807,7 @@
    "url": "https://www.city.ota.tokyo.jp/kuseijoho/ota_plan/kobetsu_plan/fukushi/koreih_kaigoh/koreiplan10.html",
    "deadline": "2026-12-01",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "3f40ca0c34a52535",
@@ -818,7 +818,7 @@
    "url": "https://www.city.ota.tokyo.jp/kuseijoho/ota_plan/kobetsu_plan/fukushi/syougaisyahukushi/shougaiplan_boshu.html",
    "deadline": "2026-12-01",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "2c9dbf747180f23f",
@@ -884,7 +884,7 @@
    "url": "http://www.city.shinjuku.lg.jp/soshiki/4015000jutaku.html",
    "deadline": "2026-12-05",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0873847f64508abd",
@@ -895,7 +895,7 @@
    "url": "https://www.city.nerima.tokyo.jp/kusei/koho/oshirase/mente_081022.html",
    "deadline": "2026-12-08",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "9bc4141e8fafe642",
@@ -906,7 +906,7 @@
    "url": "https://www.city.nerima.tokyo.jp/kusei/pubcom/oshirase/index.html",
    "deadline": "2026-12-08",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "8a016003be2e07b6",
@@ -928,7 +928,7 @@
    "url": "https://www.city.adachi.tokyo.jp/kankyo/dai4zikankyoukihonkeikaku.html",
    "deadline": "2026-12-14",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "d32b555817b6d9c7",
@@ -939,7 +939,7 @@
    "url": "http://www.city.shinjuku.lg.jp/kusei/seibi01_000001_00045.html",
    "deadline": "2026-12-15",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "bd2fd56e3f50aef9",
@@ -950,7 +950,7 @@
    "url": "https://www.city.nerima.tokyo.jp/kusei/machi/toshikeikakuzu/toshikeikaku/hikawadai_an.html",
    "deadline": "2026-12-15",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0d790eb3f3d02389",
@@ -961,7 +961,7 @@
    "url": "https://www.city.nerima.tokyo.jp/kusei/machi/toshikeikakuzu/toshikeikaku/156_an.html",
    "deadline": "2026-12-15",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "308f958111981b56",
@@ -1005,7 +1005,7 @@
    "url": "https://www.city.ota.tokyo.jp/kuseijoho/publiccomment/publiccomment_bosyu/saigaijitoirekeikaku.html",
    "deadline": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "37654114df9b9367",
@@ -1016,7 +1016,7 @@
    "url": "https://www.city.ota.tokyo.jp/kuseijoho/publiccomment/publiccomment_bosyu/R8_chiikibou_soan.html",
    "deadline": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "95409c06fa61823f",
@@ -1027,7 +1027,7 @@
    "url": "https://www.city.adachi.tokyo.jp/sekatsuese/fukushi-kenko/publiccomment.html",
    "deadline": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "1941d9757a625ba2",
@@ -1038,7 +1038,7 @@
    "url": "https://www.city.adachi.tokyo.jp/sekatsuese/publiccommentminpaku.html",
    "deadline": "2026-12-15",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "60d9be08422fc41f",
@@ -1049,7 +1049,7 @@
    "url": "https://www.city.minato.tokyo.jp/keikaku/ippaikeikakupabukome.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "3c97bc528c712c39",
@@ -1060,7 +1060,7 @@
    "url": "https://www.city.minato.tokyo.jp/seikatsuanzentan/koudoukeikaku.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "3a896f80c314393e",
@@ -1071,7 +1071,7 @@
    "url": "https://www.city.minato.tokyo.jp/bousaiseisaku/public.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "1273e1e9871329ae",
@@ -1082,7 +1082,7 @@
    "url": "https://www.city.minato.tokyo.jp/jigyou/daterherusu.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "988df219136f5a9e",
@@ -1093,7 +1093,7 @@
    "url": "https://www.city.minato.tokyo.jp/koukyoushisetsu/publiccomment20261120.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "91a72f359b176402",
@@ -1104,7 +1104,7 @@
    "url": "https://www.city.minato.tokyo.jp/kankyouseisaku/kankyoukihonkeikakuikenbosyu.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "c42209644d1d8e50",
@@ -1115,7 +1115,7 @@
    "url": "https://www.city.minato.tokyo.jp/jutakushien/tekiseikasuishinkeikaku/keikakukaitei.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "e86520ad7e1de1c9",
@@ -1126,7 +1126,7 @@
    "url": "https://www.city.minato.tokyo.jp/chiikishinkou/chiikishinkouplan_bosyu.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "9717457ffcb2afc0",
@@ -1137,7 +1137,7 @@
    "url": "https://www.city.minato.tokyo.jp/kouzoutaishinka/r8sokushinkeikaku-soan.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "712772abaa7ca74d",
@@ -1148,7 +1148,7 @@
    "url": "https://www.city.minato.tokyo.jp/jinken/jinken-danjyo/public_comment5.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "5523f781005a5831",
@@ -1159,7 +1159,7 @@
    "url": "https://www.city.minato.tokyo.jp/kyouikushomu/r8kyouikusuishinkeikakupubuliccomment.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "859c6035dfcb25f7",
@@ -1170,7 +1170,7 @@
    "url": "https://www.city.minato.tokyo.jp/sangyousinkou/sangyo/sangyokankoplan.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "5336195349d5d309",
@@ -1181,7 +1181,7 @@
    "url": "https://www.city.minato.tokyo.jp/kuyakushokaikaku/matidukurisiennbunoiten.html",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0844fb2d165ad976",
@@ -1192,7 +1192,7 @@
    "url": "https://www.city.ota.tokyo.jp/seikatsu/sumaimachinami/machizukuri/ricchitekiseika/rittekikeikaku_publiccomment.html",
    "deadline": "2026-12-22",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "616bfd04d743d81a",
@@ -1203,7 +1203,7 @@
    "url": "https://www.city.adachi.tokyo.jp/care-s/public-comment-on-dementia-policy-plan-accepting-opinions.html",
    "deadline": "2026-12-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "52dbe335a844e6d4",
@@ -1214,7 +1214,7 @@
    "url": "https://www.city.chiyoda.lg.jp/koho/kuse/sankaku-kyodo/p-comment/2026/20261205.html",
    "deadline": "2026-12-25",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "734c4094f8602ec7",
@@ -1225,7 +1225,7 @@
    "url": "https://www.city.chiyoda.lg.jp/koho/kuse/sankaku-kyodo/p-comment/2026/20261205-2.html",
    "deadline": "2026-12-25",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "2edf8c6fa981e2bb",
@@ -1236,7 +1236,7 @@
    "url": "https://www.city.ota.tokyo.jp/kuseijoho/publiccomment/publiccomment_bosyu/jyuumindaichou_hyouka.html",
    "deadline": "2026-12-29",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "dedfcef292f25dc0",
@@ -1302,7 +1302,7 @@
    "url": "https://www.city.arakawa.tokyo.jp/a046/kyouikusoumu/r8kyouikuvision.html",
    "deadline": "2027-01-03",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "e81d762a0429249f",
@@ -1313,7 +1313,7 @@
    "url": "https://www.city.arakawa.tokyo.jp/a026/fukushisuishin/koureisyaplan/publiccomment10-2.html",
    "deadline": "2027-01-03",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "cbfbd632388b1e9b",
@@ -1324,7 +1324,7 @@
    "url": "https://www.city.katsushika.lg.jp/information/1000084/1006012/1033791.html",
    "deadline": "2027-01-03",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "1c9891747706c432",
@@ -1335,7 +1335,7 @@
    "url": "https://www.city.katsushika.lg.jp/information/1000084/1006012/1033797.html",
    "deadline": "2027-01-03",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "7d0ffcd01729ff71",
@@ -1346,7 +1346,7 @@
    "url": "https://www.city.arakawa.tokyo.jp/a042/ryokuka/jourei/r8publiccomment.html",
    "deadline": "2027-01-03",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "4500844378e14165",
@@ -1357,7 +1357,7 @@
    "url": "https://www.city.ota.tokyo.jp/kuseijoho/publiccomment/publiccomment_bosyu/shogai_plan_pabukome.html",
    "deadline": "2027-01-05",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "f71e77af03c8d0f7",
@@ -1368,7 +1368,7 @@
    "url": "https://www.city.ota.tokyo.jp/kuseijoho/publiccomment/publiccomment_bosyu/sougoukeikaku_publiccomment.html",
    "deadline": "2027-01-06",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "1d998788940124b3",
@@ -1379,7 +1379,7 @@
    "url": "https://www.city.katsushika.lg.jp/information/1000084/1006012/1033732.html",
    "deadline": "2027-01-07",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "6870686c7d614d56",
@@ -1390,7 +1390,7 @@
    "url": "https://www.city.katsushika.lg.jp/information/1000084/1006014/1044261.html",
    "deadline": "2027-01-07",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "edd21b68e1942e42",
@@ -1401,7 +1401,7 @@
    "url": "https://www.city.katsushika.lg.jp/information/1000084/1006014/1033707.html",
    "deadline": "2027-01-07",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "b8781552479ece3e",
@@ -1412,7 +1412,7 @@
    "url": "https://www.city.katsushika.lg.jp/information/1000084/1006016/1044215/index.html",
    "deadline": "2027-01-07",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0f4a766c1f36e611",
@@ -1423,7 +1423,7 @@
    "url": "https://www.city.katsushika.lg.jp/information/1000084/1030259/1044243.html",
    "deadline": "2027-01-07",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "5f751db3360a5bca",
@@ -1434,7 +1434,7 @@
    "url": "https://www.city.ota.tokyo.jp/kuseijoho/publiccomment/publiccomment_bosyu/kueizyuutakutatekae.html",
    "deadline": "2027-01-12",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "b6d59c5ea0a81439",
@@ -1445,7 +1445,7 @@
    "url": "https://www.city.ota.tokyo.jp/kuseijoho/publiccomment/publiccomment_bosyu/taishinkaisyukeikaku.html",
    "deadline": "2027-01-12",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "c482bc2bbeb605b3",
@@ -1456,7 +1456,7 @@
    "url": "https://www.city.minato.tokyo.jp/kankyoueiseishidou/syukuhakusisetuikenbosyuu.html",
    "deadline": "2027-01-12",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ef30118e75afe524",
@@ -1467,7 +1467,7 @@
    "url": "https://www.city.minato.tokyo.jp/hokenyobou/public_comment_pia.html",
    "deadline": "2027-01-12",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "8356a51e9a1aed4a",
@@ -1489,7 +1489,7 @@
    "url": "https://www.city.arakawa.tokyo.jp/a001/soumu/kyoikutaiko.html",
    "deadline": "2027-02-21",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "062ada8e969a9352",
@@ -1533,7 +1533,7 @@
    "url": "https://www.city.nerima.tokyo.jp/kusei/machi/toshikeikakuzu/toshikeikaku/jyuten_gaikan2.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "1ad6e06fa11d7617",
@@ -1544,7 +1544,7 @@
    "url": "https://www.city.nerima.tokyo.jp/kusei/machi/toshikeikakuzu/ichiran/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "6ced93f0c91946af",
@@ -1577,7 +1577,7 @@
    "url": "https://www.city.nerima.tokyo.jp/aboutweb/mitsukaranaitoki.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "5cf6a03bdef86415",
@@ -1588,7 +1588,7 @@
    "url": "https://www.city.nerima.tokyo.jp/aboutweb/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "3d2b7b37df322fa0",
@@ -1599,7 +1599,7 @@
    "url": "https://www.city.nerima.tokyo.jp/aboutweb/accessibilitypolicy/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "476f5e01a160d1e4",
@@ -1610,7 +1610,7 @@
    "url": "https://www.city.nerima.tokyo.jp/shisetsu/ku/ku/about.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ed17a15d910081c0",
@@ -1621,7 +1621,7 @@
    "url": "https://www.city.nerima.tokyo.jp/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ec12820424e75304",
@@ -1665,7 +1665,7 @@
    "url": "https://www.city.minato.tokyo.jp/kuse/kocho/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "f88d9a7d6e5bf5b4",
@@ -1676,7 +1676,7 @@
    "url": "https://www.city.minato.tokyo.jp/kouchou/kuse/kocho/kuseiken/shisaku.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0b814e9f73b0291f",
@@ -1687,7 +1687,7 @@
    "url": "https://www.city.minato.tokyo.jp/kouchou/kuse/kocho/kuseiken/shuryo.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "b9f854e9130ebad0",
@@ -1698,7 +1698,7 @@
    "url": "https://www.city.minato.tokyo.jp/kankyo-machi/toshikekaku/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "029656686f160d48",
@@ -1709,7 +1709,7 @@
    "url": "https://www.city.minato.tokyo.jp/kuse/kocho/faq/kankyo-machi/toshikekaku/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "f5f299c87104d95a",
@@ -1720,7 +1720,7 @@
    "url": "https://www.city.minato.tokyo.jp/kouchou/kuse/kocho/faq/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "81f50648e939ce8e",
@@ -1731,7 +1731,7 @@
    "url": "https://www.city.minato.tokyo.jp/kankyo-machi/toshikekaku/kekaku/02-machidukuri-index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "beeb0ebe2966fe44",
@@ -1742,7 +1742,7 @@
    "url": "https://www.city.minato.tokyo.jp/kankyo-machi/toshikekaku/kekaku/02-youtochiiki-index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "06b208a21753d29f",
@@ -1753,7 +1753,7 @@
    "url": "https://www.city.minato.tokyo.jp/kankyo-machi/toshikekaku/kekaku/02-tosikeikakudouro-index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ce69e08d8ac8e67e",
@@ -1764,7 +1764,7 @@
    "url": "https://www.city.minato.tokyo.jp/toshikeikaku/toshikeikakugaiyo/ttoshikeikakugaiyo.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "2d517f2979bba36d",
@@ -1775,7 +1775,7 @@
    "url": "https://www.city.minato.tokyo.jp/toshikeikaku/17jou_setumeikai/tamatiekinisigutiekimaetiku.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "e6594950eaa1deaa",
@@ -1830,7 +1830,7 @@
    "url": "https://www.city.meguro.tokyo.jp/kikakukeiei/kusei/kouchou/pabukomeyoukousoan.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "f753ba507b87fd8c",
@@ -1841,7 +1841,7 @@
    "url": "https://www.city.meguro.tokyo.jp/kikakukeiei/kusei/kouchou/yoko.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "904c03a7f9feb24b",
@@ -1852,7 +1852,7 @@
    "url": "https://www.city.meguro.tokyo.jp/kusei/kouchou/publiccomment/boshu/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "26a1c76619df325d",
@@ -1863,7 +1863,7 @@
    "url": "https://www.city.meguro.tokyo.jp/kusei/kouchou/publiccomment/shuuryou/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "f7fa6fbf8b44251f",
@@ -1874,7 +1874,7 @@
    "url": "https://www.city.meguro.tokyo.jp/kusei/kouchou/publiccomment/sonota/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "722a1f1d77039751",
@@ -1885,7 +1885,7 @@
    "url": "https://www.city.ota.tokyo.jp/kuseijoho/publiccomment/nagare.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "c4ab23f566d5272d",
@@ -1896,7 +1896,7 @@
    "url": "https://www.city.setagaya.lg.jp/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "8158a5603790a8cf",
@@ -1907,7 +1907,7 @@
    "url": "https://www.city.setagaya.lg.jp/kuseijouhou/kuseisanka/category/11962.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ca845b4d34f5874d",
@@ -1918,7 +1918,7 @@
    "url": "https://www.city.setagaya.lg.jp/02002/7779.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "82198a98b39a3e7d",
@@ -1929,7 +1929,7 @@
    "url": "https://www.city.setagaya.lg.jp/02002/7778.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "8f56dce26b967e06",
@@ -1940,7 +1940,7 @@
    "url": "https://www.city.toshima.lg.jp/kuse/iken/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "6075391363d14d5a",
@@ -1951,7 +1951,7 @@
    "url": "https://www.city.toshima.lg.jp/016/kuse/iken/publiccomment/006692.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "1f98c4ee07ee2519",
@@ -1962,7 +1962,7 @@
    "url": "https://www.city.kita.lg.jp/city-information/feedback/1014238/1014240.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "20c556982f16084d",
@@ -1973,7 +1973,7 @@
    "url": "https://www.city.kita.lg.jp/city-information/feedback/1014238/1014241.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "c73ce646889822e1",
@@ -1984,7 +1984,7 @@
    "url": "https://www.city.kita.lg.jp/city-information/feedback/1014238/1026096/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "14a265ec38098ab9",
@@ -1995,7 +1995,7 @@
    "url": "https://www.city.kita.lg.jp/city-information/feedback/1014238/1019605/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "8a9cea1fcc76dc6e",
@@ -2006,7 +2006,7 @@
    "url": "https://www.city.kita.lg.jp/city-information/feedback/1014238/1018394/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "e28243947696caee",
@@ -2017,7 +2017,7 @@
    "url": "https://www.city.kita.lg.jp/city-information/feedback/1014238/1014242/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "46f2ee76c239064f",
@@ -2028,7 +2028,7 @@
    "url": "https://www.city.arakawa.tokyo.jp/kouhou/publiccomment/boshu/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "a2558024565d983b",
@@ -2039,7 +2039,7 @@
    "url": "https://www.city.adachi.tokyo.jp/sesaku/ku/mado/p-com-nagare.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "04296dc776a32402",
@@ -2050,7 +2050,7 @@
    "url": "https://www.city.adachi.tokyo.jp/documents/219/p-comment-jirei.pdf",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "bb5aa658159ed9c9",
@@ -2061,7 +2061,7 @@
    "url": "https://www.city.adachi.tokyo.jp/k-hinkon/kodomowakamonokeikaku-comment.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "1381018a350d7ae8",
@@ -2072,7 +2072,7 @@
    "url": "https://www.city.adachi.tokyo.jp/g-shien/20250525paburiccoment.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0e7713a8bbd0d22a",
@@ -2083,7 +2083,7 @@
    "url": "https://www.city.adachi.tokyo.jp/kodomo-unei/071121paburikkukomennto.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "cf65dadf7da59889",
@@ -2105,7 +2105,7 @@
    "url": "https://www.city.adachi.tokyo.jp/senryaku/petguideline.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0d2467c12a2edf60",
@@ -2116,7 +2116,7 @@
    "url": "https://www.city.adachi.tokyo.jp/toshi/universal_design_publiccomment_rokucho.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "27468df506a81c33",
@@ -2127,7 +2127,7 @@
    "url": "https://www.city.adachi.tokyo.jp/saigai/saigaitaisakujoreikaisei.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "c0cc1593383fb2fb",
@@ -2138,7 +2138,7 @@
    "url": "https://www.city.adachi.tokyo.jp/machizukuri/shakaishihon_jigo.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0e92c57ba33943cb",
@@ -2149,7 +2149,7 @@
    "url": "https://www.city.adachi.tokyo.jp/zaisan/koumanepabukome.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "c152853369a0c8a5",
@@ -2160,7 +2160,7 @@
    "url": "https://www.city.adachi.tokyo.jp/kotsu/koukyoukoutuukeikaku_pabukome.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "214f32128a20800c",
@@ -2171,7 +2171,7 @@
    "url": "https://www.city.adachi.tokyo.jp/sesaku/publiccomment_kihonkeikaku.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "0ccccafc1fc8057b",
@@ -2182,7 +2182,7 @@
    "url": "https://www.city.adachi.tokyo.jp/machizukuri/higashiguchichikumachi.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "032545842cecac37",
@@ -2193,7 +2193,7 @@
    "url": "https://www.city.adachi.tokyo.jp/k-shinsa/pabukome_sokusinkeikaku.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "6db081a2bf5dc5ce",
@@ -2215,7 +2215,7 @@
    "url": "https://www.city.adachi.tokyo.jp/kotsu/jikatsu_pabukome2.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "4357ac4e43bfd08c",
@@ -2237,7 +2237,7 @@
    "url": "https://www.city.adachi.tokyo.jp/somu/dai2jijinkenshishin-publiccomment.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "710becc5271823bf",
@@ -2248,7 +2248,7 @@
    "url": "https://www.city.edogawa.tokyo.jp/documents/10674/tetsuzuki3.pdf",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "d6d995723053ef8e",
@@ -2259,7 +2259,7 @@
    "url": "https://www.city.edogawa.tokyo.jp/kuseijoho/kohokocho/publiccomment/koubo/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "a52a83677b3f07e5",
@@ -2270,7 +2270,7 @@
    "url": "https://www.city.edogawa.tokyo.jp/kuseijoho/index.html",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "7e56077a2b49359c",
@@ -2281,7 +2281,7 @@
    "url": "https://www.metro.tokyo.lg.jp/search?keyword=&purpose=163050",
    "deadline": null,
    "first_seen": "2026-07-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "bc85d3dbbb0be7a9",
@@ -2292,7 +2292,7 @@
    "url": "https://www.city.bunkyo.lg.jp/kuseijouhou/kouhou/publiccomment/index.html",
    "deadline": null,
    "first_seen": "2026-07-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "2a66dae819fe9bd2",
@@ -2303,7 +2303,7 @@
    "url": "https://www.city.bunkyo.lg.jp/b003/p006166.html",
    "deadline": null,
    "first_seen": "2026-07-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "b49353dad0077963",
@@ -2369,7 +2369,7 @@
    "url": "https://www.city.bunkyo.lg.jp/b003/p006169.html",
    "deadline": null,
    "first_seen": "2026-07-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "db3693ab3cc00434",
@@ -2380,7 +2380,7 @@
    "url": "https://www.city.bunkyo.lg.jp/b003/p008028.html",
    "deadline": null,
    "first_seen": "2026-07-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "3305f47655fbef54",
@@ -2391,7 +2391,7 @@
    "url": "https://www.city.bunkyo.lg.jp/b003/publiccoment_r4.html",
    "deadline": null,
    "first_seen": "2026-07-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "be3cd85a0b80d934",
@@ -2402,7 +2402,7 @@
    "url": "https://www.city.bunkyo.lg.jp/b003/p006170.html",
    "deadline": null,
    "first_seen": "2026-07-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "966211c6b576353d",
@@ -2424,7 +2424,7 @@
    "url": "https://www.city.adachi.tokyo.jp/s-shinko/1205public.html",
    "deadline": null,
    "first_seen": "2026-08-26",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "cc835f6faed5e874",
@@ -2512,7 +2512,7 @@
    "url": "https://www.city.adachi.tokyo.jp/ze/20260727pabcome.html",
    "deadline": null,
    "first_seen": "2026-09-11",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "aaa443861da679f3",
@@ -2545,7 +2545,7 @@
    "url": "https://www.city.nerima.tokyo.jp/hokenfukushi/hoken/kansensho/seasonal_influenza.html",
    "deadline": null,
    "first_seen": "2026-09-18",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "69efdb5be5399ec5",
@@ -2699,7 +2699,7 @@
    "url": "https://www.city.nerima.tokyo.jp/kurashi/bosai/bohan/20230317_.html",
    "deadline": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "54dc824bae0eee2a",
@@ -2710,7 +2710,7 @@
    "url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/006/650/index_1054.pdf",
    "deadline": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "5141b472697f261b",
@@ -2721,7 +2721,7 @@
    "url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/006/650/index_38.txt",
    "deadline": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "516c471b27c38767",
@@ -2732,7 +2732,7 @@
    "url": "https://www.city.bunkyo.lg.jp/b003/p008292.html",
    "deadline": null,
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ce00d028ba6dc254",
@@ -2754,7 +2754,7 @@
    "url": "https://www.city.adachi.tokyo.jp/senryaku/bosai/saigaijinotoirekakuhokannrikeikaku.html",
    "deadline": null,
    "first_seen": "2026-10-31",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "9ddbd17ad16f1c9a",
@@ -2809,7 +2809,7 @@
    "url": "https://www.city.chiyoda.lg.jp/koho/kuse/sankaku-kyodo/p-comment/2026/20261105.html",
    "deadline": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "17b6fdee87663cb1",
@@ -2842,7 +2842,7 @@
    "url": "https://www.city.adachi.tokyo.jp/sesaku/202608kugikai.html",
    "deadline": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "ff5a586c295c6192",
@@ -2853,7 +2853,7 @@
    "url": "https://www.city.adachi.tokyo.jp/kyoikushido/ijimepubliccomment.html",
    "deadline": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "71636d1985dd3674",
@@ -2864,7 +2864,7 @@
    "url": "https://www.city.chiyoda.lg.jp/koho/kuse/sankaku-kyodo/p-comment/2026/20261120.html",
    "deadline": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "398531c17b53eb6c",
@@ -2886,7 +2886,7 @@
    "url": "https://www.city.nerima.tokyo.jp/nerimakids/joho/boshu/child_pubcom/index.html",
    "deadline": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "id": "621f9f3c7427e95d",
@@ -2897,7 +2897,7 @@
    "url": "https://www.city.minato.tokyo.jp/kouchoutan/pubcom.html",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   }
  ]
 }
