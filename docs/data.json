@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T09:16:43.740294+09:00",
+ "generated_at": "2026-12-18T20:01:15.212172+09:00",
  "sources": {
   "egov-pubcome": {
    "name": "e-Gov パブリックコメント（国）",
    "area": "国",
-   "fails": 257,
+   "fails": 258,
    "last_success": "2026-08-11T02:37:28.743127+09:00",
    "items_seen": 13,
    "last_error": "fetch failed: https://public-comment.e-gov.go.jp/rss/pcm_list.xml"
@@ -13,182 +13,182 @@
    "name": "練馬区 手続中の都市計画（縦覧・意見書）",
    "area": "練馬区",
    "fails": 0,
-   "last_success": "2026-12-18T09:15:39.388886+09:00",
+   "last_success": "2026-12-18T20:00:36.007335+09:00",
    "items_seen": 16
   },
   "chiyoda-pubcome": {
    "name": "千代田区 パブリックコメント",
    "area": "千代田区",
    "fails": 0,
-   "last_success": "2026-12-18T09:15:45.750534+09:00",
-   "items_seen": 5
+   "last_success": "2026-12-18T20:00:38.088051+09:00",
+   "items_seen": 3
   },
   "chuo-rss": {
    "name": "中央区 新着情報RSS",
    "area": "中央区",
    "fails": 0,
-   "last_success": "2026-12-18T09:15:49.222191+09:00",
+   "last_success": "2026-12-18T20:00:39.800419+09:00",
    "items_seen": 0
   },
   "minato-pubcome": {
    "name": "港区 パブリックコメント",
    "area": "港区",
    "fails": 0,
-   "last_success": "2026-12-18T09:15:49.867340+09:00",
+   "last_success": "2026-12-18T20:00:41.014488+09:00",
    "items_seen": 19
   },
   "minato-juran": {
    "name": "港区 都市計画案の縦覧",
    "area": "港区",
    "fails": 0,
-   "last_success": "2026-12-18T09:15:51.317242+09:00",
-   "items_seen": 9
+   "last_success": "2026-12-18T20:00:42.495938+09:00",
+   "items_seen": 8
   },
   "shinjuku-pubcome": {
    "name": "新宿区 パブリックコメント募集一覧",
    "area": "新宿区",
    "fails": 0,
-   "last_success": "2026-12-18T09:15:53.577277+09:00",
+   "last_success": "2026-12-18T20:00:44.550463+09:00",
    "items_seen": 0
   },
   "shinjuku-rss": {
    "name": "新宿区 新着情報RSS",
    "area": "新宿区",
    "fails": 0,
-   "last_success": "2026-12-18T09:15:54.286445+09:00",
-   "items_seen": 3
+   "last_success": "2026-12-18T20:00:45.478995+09:00",
+   "items_seen": 2
   },
   "bunkyo-pubcome": {
    "name": "文京区 パブリックコメント",
    "area": "文京区",
    "fails": 0,
-   "last_success": "2026-12-18T09:15:58.296460+09:00",
+   "last_success": "2026-12-18T20:00:47.149416+09:00",
    "items_seen": 7
   },
   "shinagawa-pubcome": {
    "name": "品川区 パブリックコメント",
    "area": "品川区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:00.039818+09:00",
+   "last_success": "2026-12-18T20:00:48.663641+09:00",
    "items_seen": 2
   },
   "meguro-pubcome": {
    "name": "目黒区 パブリックコメント",
    "area": "目黒区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:03.906524+09:00",
+   "last_success": "2026-12-18T20:00:50.724306+09:00",
    "items_seen": 5
   },
   "ota-pubcome": {
    "name": "大田区 パブリックコメント",
    "area": "大田区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:06.255123+09:00",
+   "last_success": "2026-12-18T20:00:52.638794+09:00",
    "items_seen": 12
   },
   "setagaya-pubcome": {
    "name": "世田谷区 パブリックコメント",
    "area": "世田谷区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:09.707159+09:00",
+   "last_success": "2026-12-18T20:00:54.357776+09:00",
    "items_seen": 4
   },
   "shibuya-pubcome": {
    "name": "渋谷区 パブリックコメント",
    "area": "渋谷区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:10.678948+09:00",
+   "last_success": "2026-12-18T20:00:55.987905+09:00",
    "items_seen": 0
   },
   "suginami-pubcome": {
    "name": "杉並区 パブリックコメント",
    "area": "杉並区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:16.140195+09:00",
+   "last_success": "2026-12-18T20:00:57.461235+09:00",
    "items_seen": 0
   },
   "suginami-rss": {
    "name": "杉並区 新着情報RSS（区政情報）",
    "area": "杉並区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:16.697120+09:00",
+   "last_success": "2026-12-18T20:00:58.731283+09:00",
    "items_seen": 0
   },
   "toshima-pubcome": {
    "name": "豊島区 パブリックコメント",
    "area": "豊島区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:20.153821+09:00",
+   "last_success": "2026-12-18T20:01:00.315142+09:00",
    "items_seen": 2
   },
   "kita-pubcome": {
    "name": "北区 パブリックコメント",
    "area": "北区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:21.013500+09:00",
+   "last_success": "2026-12-18T20:01:01.789700+09:00",
    "items_seen": 6
   },
   "arakawa-pubcome": {
    "name": "荒川区 パブリックコメント",
    "area": "荒川区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:24.968797+09:00",
+   "last_success": "2026-12-18T20:01:03.454744+09:00",
    "items_seen": 5
   },
   "adachi-pubcome": {
    "name": "足立区 パブリックコメント",
    "area": "足立区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:28.390982+09:00",
+   "last_success": "2026-12-18T20:01:04.815168+09:00",
    "items_seen": 29
   },
   "adachi-rss": {
    "name": "足立区 新着情報RSS",
    "area": "足立区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:28.863961+09:00",
+   "last_success": "2026-12-18T20:01:06.212630+09:00",
    "items_seen": 0
   },
   "katsushika-pubcome": {
    "name": "葛飾区 パブリックコメント",
    "area": "葛飾区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:30.481165+09:00",
+   "last_success": "2026-12-18T20:01:07.682229+09:00",
    "items_seen": 7
   },
   "edogawa-pubcome": {
    "name": "江戸川区 パブリックコメント",
    "area": "江戸川区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:34.340832+09:00",
+   "last_success": "2026-12-18T20:01:09.452703+09:00",
    "items_seen": 3
   },
   "nerima-rss": {
    "name": "練馬区 新着情報RSS",
    "area": "練馬区",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:40.008639+09:00",
+   "last_success": "2026-12-18T20:01:11.705680+09:00",
    "items_seen": 2
   },
   "tokyo-pubcome": {
    "name": "東京都 意見募集",
    "area": "東京都",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:40.917079+09:00",
+   "last_success": "2026-12-18T20:01:12.557314+09:00",
    "items_seen": 1
   },
   "tokyo-juran": {
    "name": "東京都 縦覧中の都市計画の案",
    "area": "東京都",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:42.526200+09:00",
+   "last_success": "2026-12-18T20:01:14.083775+09:00",
    "items_seen": 0
   },
   "musashino-pubcome": {
    "name": "武蔵野市 パブリックコメント",
    "area": "武蔵野市",
    "fails": 0,
-   "last_success": "2026-12-18T09:16:43.737076+09:00",
+   "last_success": "2026-12-18T20:01:15.209927+09:00",
    "items_seen": 0
   }
  },
@@ -1049,6 +1049,17 @@
    "url": "https://www.city.nerima.tokyo.jp/kusei/koho/oshirase/mente_081022.html",
    "deadline": "2026-12-17",
    "first_seen": "2026-12-17",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "ce34590b02220a24",
+   "source": "nerima-juran",
+   "area": "練馬区",
+   "kind": "juran",
+   "title": "緊急メンテナンスに伴う一部サービスの停止について（12月18日午後1時 時点）",
+   "url": "https://www.city.nerima.tokyo.jp/kusei/koho/oshirase/mente_081022.html",
+   "deadline": "2026-12-18",
+   "first_seen": "2026-12-18",
    "last_seen": "2026-12-18"
   },
   {
