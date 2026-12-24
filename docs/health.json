@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T21:03:56.656959+09:00",
+ "generated_at": "2026-12-24T10:13:50.093567+09:00",
  "failing": [
   {
    "id": "egov-pubcome",
    "name": "e-Gov パブリックコメント（国）",
    "area": "国",
-   "fails": 268,
+   "fails": 269,
    "last_error": "fetch failed: https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
    "last_success": "2026-08-11T02:37:28.743127+09:00"
   }
