@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T10:32:07.171534+09:00",
+ "generated_at": "2026-12-31T21:56:05.324000+09:00",
  "sources": {
   "egov-pubcome": {
    "name": "e-Gov パブリックコメント（国）",
    "area": "国",
-   "fails": 283,
+   "fails": 284,
    "last_success": "2026-08-11T02:37:28.743127+09:00",
    "items_seen": 13,
    "last_error": "fetch failed: https://public-comment.e-gov.go.jp/rss/pcm_list.xml"
@@ -13,182 +13,182 @@
    "name": "練馬区 手続中の都市計画（縦覧・意見書）",
    "area": "練馬区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:13.538490+09:00",
+   "last_success": "2026-12-31T21:55:11.391968+09:00",
    "items_seen": 16
   },
   "chiyoda-pubcome": {
    "name": "千代田区 パブリックコメント",
    "area": "千代田区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:16.434704+09:00",
+   "last_success": "2026-12-31T21:55:14.480308+09:00",
    "items_seen": 5
   },
   "chuo-rss": {
    "name": "中央区 新着情報RSS",
    "area": "中央区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:18.705717+09:00",
+   "last_success": "2026-12-31T21:55:18.210128+09:00",
    "items_seen": 0
   },
   "minato-pubcome": {
    "name": "港区 パブリックコメント",
    "area": "港区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:19.498526+09:00",
+   "last_success": "2026-12-31T21:55:18.760753+09:00",
    "items_seen": 8
   },
   "minato-juran": {
    "name": "港区 都市計画案の縦覧",
    "area": "港区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:21.127258+09:00",
+   "last_success": "2026-12-31T21:55:20.268132+09:00",
    "items_seen": 8
   },
   "shinjuku-pubcome": {
    "name": "新宿区 パブリックコメント募集一覧",
    "area": "新宿区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:23.286992+09:00",
+   "last_success": "2026-12-31T21:55:22.519663+09:00",
    "items_seen": 0
   },
   "shinjuku-rss": {
    "name": "新宿区 新着情報RSS",
    "area": "新宿区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:23.953400+09:00",
+   "last_success": "2026-12-31T21:55:23.224646+09:00",
    "items_seen": 1
   },
   "bunkyo-pubcome": {
    "name": "文京区 パブリックコメント",
    "area": "文京区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:27.044309+09:00",
+   "last_success": "2026-12-31T21:55:26.574616+09:00",
    "items_seen": 7
   },
   "shinagawa-pubcome": {
    "name": "品川区 パブリックコメント",
    "area": "品川区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:27.980672+09:00",
+   "last_success": "2026-12-31T21:55:27.476749+09:00",
    "items_seen": 2
   },
   "meguro-pubcome": {
    "name": "目黒区 パブリックコメント",
    "area": "目黒区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:31.893595+09:00",
+   "last_success": "2026-12-31T21:55:31.986157+09:00",
    "items_seen": 5
   },
   "ota-pubcome": {
    "name": "大田区 パブリックコメント",
    "area": "大田区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:34.691344+09:00",
+   "last_success": "2026-12-31T21:55:34.389500+09:00",
    "items_seen": 8
   },
   "setagaya-pubcome": {
    "name": "世田谷区 パブリックコメント",
    "area": "世田谷区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:38.210946+09:00",
+   "last_success": "2026-12-31T21:55:38.172763+09:00",
    "items_seen": 4
   },
   "shibuya-pubcome": {
    "name": "渋谷区 パブリックコメント",
    "area": "渋谷区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:39.739126+09:00",
+   "last_success": "2026-12-31T21:55:39.263666+09:00",
    "items_seen": 0
   },
   "suginami-pubcome": {
    "name": "杉並区 パブリックコメント",
    "area": "杉並区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:45.240817+09:00",
+   "last_success": "2026-12-31T21:55:42.620577+09:00",
    "items_seen": 0
   },
   "suginami-rss": {
    "name": "杉並区 新着情報RSS（区政情報）",
    "area": "杉並区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:46.255055+09:00",
+   "last_success": "2026-12-31T21:55:43.472489+09:00",
    "items_seen": 0
   },
   "toshima-pubcome": {
    "name": "豊島区 パブリックコメント",
    "area": "豊島区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:49.126857+09:00",
+   "last_success": "2026-12-31T21:55:47.385097+09:00",
    "items_seen": 2
   },
   "kita-pubcome": {
    "name": "北区 パブリックコメント",
    "area": "北区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:50.063508+09:00",
+   "last_success": "2026-12-31T21:55:48.456589+09:00",
    "items_seen": 6
   },
   "arakawa-pubcome": {
    "name": "荒川区 パブリックコメント",
    "area": "荒川区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:52.462176+09:00",
+   "last_success": "2026-12-31T21:55:51.887298+09:00",
    "items_seen": 1
   },
   "adachi-pubcome": {
    "name": "足立区 パブリックコメント",
    "area": "足立区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:55.902471+09:00",
+   "last_success": "2026-12-31T21:55:54.877644+09:00",
    "items_seen": 30
   },
   "adachi-rss": {
    "name": "足立区 新着情報RSS",
    "area": "足立区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:56.683543+09:00",
+   "last_success": "2026-12-31T21:55:55.221483+09:00",
    "items_seen": 1
   },
   "katsushika-pubcome": {
    "name": "葛飾区 パブリックコメント",
    "area": "葛飾区",
    "fails": 0,
-   "last_success": "2026-12-31T10:31:58.203760+09:00",
+   "last_success": "2026-12-31T21:55:56.731743+09:00",
    "items_seen": 7
   },
   "edogawa-pubcome": {
    "name": "江戸川区 パブリックコメント",
    "area": "江戸川区",
    "fails": 0,
-   "last_success": "2026-12-31T10:32:01.967631+09:00",
+   "last_success": "2026-12-31T21:56:00.220360+09:00",
    "items_seen": 3
   },
   "nerima-rss": {
    "name": "練馬区 新着情報RSS",
    "area": "練馬区",
    "fails": 0,
-   "last_success": "2026-12-31T10:32:03.195640+09:00",
+   "last_success": "2026-12-31T21:56:01.133436+09:00",
    "items_seen": 2
   },
   "tokyo-pubcome": {
    "name": "東京都 意見募集",
    "area": "東京都",
    "fails": 0,
-   "last_success": "2026-12-31T10:32:04.562085+09:00",
+   "last_success": "2026-12-31T21:56:02.336837+09:00",
    "items_seen": 1
   },
   "tokyo-juran": {
    "name": "東京都 縦覧中の都市計画の案",
    "area": "東京都",
    "fails": 0,
-   "last_success": "2026-12-31T10:32:05.954399+09:00",
+   "last_success": "2026-12-31T21:56:04.130083+09:00",
    "items_seen": 0
   },
   "musashino-pubcome": {
    "name": "武蔵野市 パブリックコメント",
    "area": "武蔵野市",
    "fails": 0,
-   "last_success": "2026-12-31T10:32:07.168724+09:00",
+   "last_success": "2026-12-31T21:56:05.321593+09:00",
    "items_seen": 0
   }
  },
